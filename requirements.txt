@@ -1,0 +1,8 @@
+streamlit
+supabase
+joblib
+pandas
+numpy
+scikit-learn
+xgboost
+python-dotenv
